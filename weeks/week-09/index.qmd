@@ -1,0 +1,26 @@
+---
+title: "Week 09 — Morphodynamics I"
+---
+## Overview
+
+Bed evolution, sediment continuity and numerical stability.
+
+## Lecture materials
+
+Materials will be posted here when released.
+
+## Readings
+
+Public readings or links will be posted here.
+
+## Tutorial
+
+Bed evolution, sediment continuity and numerical stability. Instructions and data will be added when released.
+
+## Assignments
+
+Instructions will be posted here when released. Submit assessed work through Canvas.
+
+[Computational laboratory](../../lab.qmd)
+
+[Previous week](../week-08/index.qmd) · [Schedule](../../schedule.qmd) · [Next week](../week-10/index.qmd)

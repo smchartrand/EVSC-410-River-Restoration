@@ -1,0 +1,28 @@
+---
+title: "Week 04 — Traditional knowledge and science"
+---
+## Overview
+
+Lecture: Traditional knowledge and science.
+
+Tutorial: Exceedance probabilities, return periods and Stoltz Bluff evidence synthesis.
+
+## Lecture materials
+
+Materials will be posted here when released.
+
+## Readings
+
+Public readings or links will be posted here.
+
+## Tutorial
+
+Exceedance probabilities, return periods and Stoltz Bluff evidence synthesis. Instructions and data will be added when released.
+
+## Assignments
+
+Instructions will be posted here when released. Submit assessed work through Canvas.
+
+[Stoltz Bluff case study](../../cases.qmd)
+
+[Previous week](../week-03/index.qmd) · [Schedule](../../schedule.qmd) · [Next week](../week-05/index.qmd)

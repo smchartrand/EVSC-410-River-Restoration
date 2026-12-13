@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "images/**"
+    - "notes/*.pdf"
+    - "weeks/**/materials/**"
+website:
+  title: "EVSC 410 | River Restoration"
+  navbar:
+    background: "#233e40"
+    foreground: white
+    left:
+      - href: index.qmd
+        text: Home
+      - syllabus.qmd
+      - schedule.qmd
+      - lab.qmd
+      - cases.qmd
+      - notes.qmd
+  page-footer: "EVSC 410 · Simon Fraser University · Landscape Dynamics Lab"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    html-math-method: mathjax
+execute:
+  enabled: false

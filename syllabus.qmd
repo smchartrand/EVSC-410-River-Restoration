@@ -1,0 +1,19 @@
+# Course syllabus
+
+**Draft for instructor review — not yet an official syllabus.**
+
+EVSC 410 · River Restoration · Simon Fraser University
+
+Instructor: Shawn M. Chartrand
+
+## Course structure
+
+Two hours of lecture and two hours of tutorial weekly. The course emphasizes active learning, physical river science, restoration planning and monitoring. Weeks 2–4 lectures retain the science philosophy and traditional knowledge themes. Hydrology and flood-frequency analysis are developed in tutorials during Weeks 1–4, alongside the Stoltz Bluff case; expanded computational tutorials occupy Weeks 5–9. See the [proposed schedule](schedule.qmd).
+
+## Assessment
+
+The 2025 syllabus allocated 10% to engagement quizzes, 40% to tutorials/discussions/final project, and 50% to three mini-exams. These are historical allocations pending confirmation. Canvas remains the location for assessments, submissions, grades and restricted resources.
+
+## Course information
+
+Public materials are organized by week on this website. Official dates, meeting rooms, office hours, deadlines, assessment policies and prerequisites will be confirmed before release.

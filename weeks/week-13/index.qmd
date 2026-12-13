@@ -1,0 +1,26 @@
+---
+title: "Week 13 — River restoration and climate change"
+---
+## Overview
+
+Climate sensitivity and project synthesis.
+
+## Lecture materials
+
+Materials will be posted here when released.
+
+## Readings
+
+Public readings or links will be posted here.
+
+## Tutorial
+
+Climate sensitivity and project synthesis. Instructions and data will be added when released.
+
+## Assignments
+
+Instructions will be posted here when released. Submit assessed work through Canvas.
+
+[Computational laboratory](../../lab.qmd)
+
+[Previous week](../week-12/index.qmd) · [Schedule](../../schedule.qmd)

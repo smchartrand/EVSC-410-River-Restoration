@@ -1,0 +1,19 @@
+# Course schedule
+
+Draft instructional sequence; calendar dates and reading break to be confirmed.
+
+| Week | Lecture | Tutorial / case work |
+|---|---|---|
+| [1](weeks/week-01/index.qmd) | Course introduction and example river restoration project: Stoltz Bluff | Climate and daily streamflow; Stoltz Bluff initial observations |
+| [2](weeks/week-02/index.qmd) | The Western scientific framework and what is science? | Hydrologic regimes, streamflow variability and watershed context; Stoltz Bluff |
+| [3](weeks/week-03/index.qmd) | Developing research questions: the what and why | Annual peak flows, flood-frequency analysis and case evidence |
+| [4](weeks/week-04/index.qmd) | Traditional knowledge and science | Exceedance probabilities, return periods and Stoltz Bluff evidence synthesis |
+| [5](weeks/week-05/index.qmd) | River hydraulics I | Continuity, flow classification and normal depth |
+| [6](weeks/week-06/index.qmd) | River hydraulics II and bedload | Flow resistance, shear stress and sediment mobility |
+| [7](weeks/week-07/index.qmd) | Hydraulic geometry | Width, depth and velocity relationships |
+| [8](weeks/week-08/index.qmd) | Bankfull and effective discharge | Flow frequency and sediment transport effectiveness |
+| [9](weeks/week-09/index.qmd) | Morphodynamics I | Bed evolution, sediment continuity and numerical stability |
+| [10](weeks/week-10/index.qmd) | Morphodynamics II and process-based restoration | Numerical experiments and restoration alternatives |
+| [11](weeks/week-11/index.qmd) | Restoration plans and management | Design rationale and project work |
+| [12](weeks/week-12/index.qmd) | Post-project monitoring and adaptation | Monitoring indicators and project work |
+| [13](weeks/week-13/index.qmd) | River restoration and climate change | Climate sensitivity and project synthesis |

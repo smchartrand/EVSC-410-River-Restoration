@@ -1,0 +1,28 @@
+---
+title: "Week 03 — Developing research questions: the what and why"
+---
+## Overview
+
+Lecture: Developing research questions: the what and why.
+
+Tutorial: Annual peak flows, flood-frequency analysis and case evidence.
+
+## Lecture materials
+
+Materials will be posted here when released.
+
+## Readings
+
+Public readings or links will be posted here.
+
+## Tutorial
+
+Annual peak flows, flood-frequency analysis and case evidence. Instructions and data will be added when released.
+
+## Assignments
+
+Instructions will be posted here when released. Submit assessed work through Canvas.
+
+[Stoltz Bluff case study](../../cases.qmd)
+
+[Previous week](../week-02/index.qmd) · [Schedule](../../schedule.qmd) · [Next week](../week-04/index.qmd)

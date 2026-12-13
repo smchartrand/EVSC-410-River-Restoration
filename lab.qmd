@@ -1,0 +1,9 @@
+# Computational laboratory
+
+## Morphodynamics
+
+[Launch the existing JupyterLite model](https://smchartrand.github.io/EVSC-410-Morphodynamics/lab/index.html).
+
+## Hydrology, flood frequency, hydraulics and sediment transport
+
+Exercises will be linked as they are released.
