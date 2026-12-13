@@ -19,9 +19,9 @@ website:
       - cases.qmd
       - notes.qmd
   page-footer:
-  left: "© 2026 Shawn M. Chartrand"
-  center: "EVSC 410 · River Restoration"
-  right: "Simon Fraser University · Landscape Dynamics Lab"
+    left: "© 2026 Shawn M. Chartrand"
+    center: "EVSC 410 · River Restoration"
+    right: "Simon Fraser University · Landscape Dynamics Lab"
 format:
   html:
     theme: cosmo
