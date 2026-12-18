@@ -25,6 +25,10 @@ This course introduces the interdisciplinary field of river restoration, emphasi
 ## Weekly materials
 
 ::: {.week}
+[Week 00 — What does it mean to restora a river](weeks/week-00/index.qmd)
+:::
+
+::: {.week}
 [Week 01 — Course introduction and example river restoration project: Stoltz Bluff](weeks/week-01/index.qmd)
 :::
 
@@ -77,5 +81,5 @@ This course introduces the interdisciplinary field of river restoration, emphasi
 :::
 
 ::: {.week}
-[Week 14 — Final class](weeks/week-14/index.qmd)
+[Week 14 — Final class](see Week 13)
 :::
