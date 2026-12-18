@@ -18,7 +18,6 @@ website:
       - schedule.qmd
       - cases.qmd
       - lab.qmd
-      - notes.qmd
   page-footer:
     left: "© 2026 Shawn M. Chartrand"
     center: "EVSC 410 · River Restoration"
