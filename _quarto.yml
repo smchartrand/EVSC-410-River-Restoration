@@ -16,8 +16,8 @@ website:
         text: Home
       - syllabus.qmd
       - schedule.qmd
-      - lab.qmd
       - cases.qmd
+      - lab.qmd
       - notes.qmd
   page-footer:
     left: "© 2026 Shawn M. Chartrand"
