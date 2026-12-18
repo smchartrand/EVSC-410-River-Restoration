@@ -20,7 +20,7 @@ Understanding river processes and applying science to restoration practice.
 
 This course introduces the interdisciplinary field of river restoration, emphasizing the physical elements of river science and their application to restoration actions and follow-up monitoring. Lectures and tutorials connect physical principles, data analysis, numerical experiments and case studies.
 
-[Course syllabus](syllabus.qmd) · [Weekly materials](schedule.qmd) · [Lecture notes](notes.qmd) · [Case studies](cases.qmd) · [Computational laboratory](lab.qmd)
+[Course syllabus](syllabus.qmd) · [Weekly materials](schedule.qmd) · [Case studies](cases.qmd) · [Computational laboratory](lab.qmd)
 
 ## Weekly materials
 
