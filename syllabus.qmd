@@ -1,19 +1,89 @@
-# Course syllabus
+---
+title: "Course Syllabus"
+subtitle: "EVSC 410 River Restoration | Spring 2027"
+toc: false
+---
 
-**Draft for instructor review — not yet an official syllabus.**
+## Course Overview
 
-EVSC 410 · River Restoration · Simon Fraser University
+In this class you will be introduced to the interdisciplinary field of
+river restoration, with a focus on applying the physical elements of
+the science to the practice, including learning about general science
+philosophy as background, then critical aspects of river science,
+followed by how this is all packaged in the form of river restoration
+actions and follow-up monitoring.
 
-Instructor: Shawn M. Chartrand
+This course is structured around collaborative, active learning.
+Each week will consist of a combination of lectures, group activities,
+discussions, readings and a two-hour tutorial. The course also includes
+a field trip to Squamish where we will have on the ground time to learn
+from a restoration project completed more than a decade ago.
 
-## Course structure
+## Course Information
 
-Two hours of lecture and two hours of tutorial weekly. The course emphasizes active learning, physical river science, restoration planning and monitoring. Weeks 2–4 lectures retain the science philosophy and traditional knowledge themes. Hydrology and flood-frequency analysis are developed in tutorials during Weeks 1–4, alongside the Stoltz Bluff case; expanded computational tutorials occupy Weeks 5–9. See the [proposed schedule](schedule.qmd).
+| | |
+|:---|:---|
+| **University** | Simon Fraser University |
+| **School** | School of Environmental Science |
+| **Instructor** | Shawn M. Chartrand |
+| **E-mail** | [shawn_chartrand@sfu.ca](mailto:shawn_chartrand@sfu.ca) |
+| **Office** | TASC2–8908 |
+| **Office Hours** | Mondays, 13:30–14:15 |
+| **Lecture** | Mondays, 14:30–16:20 |
+| **Lecture Room** | WMC3510 |
+| **Tutorial** | Tuesdays, 12:30–14:20 |
+| **Tutorial Room** | WMC2503 |
 
-## Assessment
+## Assessment Details
 
-The 2025 syllabus allocated 10% to engagement quizzes, 40% to tutorials/discussions/final project, and 50% to three mini-exams. These are historical allocations pending confirmation. Canvas remains the location for assessments, submissions, grades and restricted resources.
+| Assessment | Points |
+|:---|---:|
+| Class Engagement Quizzes | 10 |
+| Tutorial Assignments, Discussions and Final Class Project | 40 |
+| &nbsp;&nbsp; Weekly Tutorial Exercises | (22) |
+| &nbsp;&nbsp; Final Term Project | (18) |
+| Assignment | 10 |
+| Mini-exams (three equally weighted exams) | 40 |
+| **Total** | **100** |
 
-## Course information
+## Full Course Syllabus
 
-Public materials are organized by week on this website. Official dates, meeting rooms, office hours, deadlines, assessment policies and prerequisites will be confirmed before release.
+The full course syllabus provides details concerning the educational
+goals, course structure, assessment, lecture and tutorial schedule,
+and policies for the course.
+
+Please review the syllabus carefully at the beginning of the semester
+and refer to it throughout the course.
+
+[Download Course Syllabus (PDF)](syllabus/EVSC410-Spring27_Syllabus.pdf){.btn .btn-primary download="EVSC410-Spring27_Syllabus.pdf"}
+
+[Open syllabus in a new browser tab](syllabus/EVSC410-Spring27_Syllabus.pdf){target="_blank" rel="noopener"}
+
+```{=html}
+<iframe
+    src="syllabus/EVSC410-Spring27_Syllabus.pdf"
+    title="EVSC 410 Spring 2027 Course Syllabus"
+    width="100%"
+    height="1000"
+    style="border: 1px solid #cccccc; border-radius: 4px;">
+</iframe>
+```
+
+## Lecture and Tutorial Schedule
+
+Please refer to the [Course Schedule](schedule.qmd) for weekly
+lecture topics, readings, tutorial topics and important assessment
+dates.
+
+## Course Materials
+
+Public course materials are available on this course website.
+No sensitive or student-specific information will be stored on
+the GitHub site.
+
+Weekly readings will be handed out in class the week prior to
+when the reading is due, except for the first week. Lecture slides
+will be available before lectures on the course website.
+
+Course resources are copyrighted intellectual property of the
+Instructor.
