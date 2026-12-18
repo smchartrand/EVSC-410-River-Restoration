@@ -1,26 +1,28 @@
 ---
-title: "Week 12 — Post-project monitoring and adaptation"
+title: "Week 12 — Morphodynamic modeling: Case III"
+subtitle: "Theme 3: River Restoration Planning and Practice"
+toc: false
 ---
-## Overview
 
-Monitoring indicators and project work.
-
-## Lecture materials
-
-Materials will be posted here when released.
+**Monday, March 29:** No class Monday — university closed.  
+**Tuesday, March 30:** 11. Morphodynamic modeling: Case III.
 
 ## Readings
 
-Public readings or links will be posted here.
+No readings. Work on the term project.
 
 ## Tutorial
 
-Monitoring indicators and project work. Instructions and data will be added when released.
+**11. Morphodynamic modeling: Case III**
 
-## Assignments
+Tutorial instructions and any public datasets will be posted here when released. Bring a laptop. Tutorial work is completed in class and submitted at the end of tutorial.
 
-Instructions will be posted here when released. Submit assessed work through Canvas.
+[Open the computational laboratory](../../lab.qmd)
 
-[Computational laboratory](../../lab.qmd)
+## Assignments and term project
 
-[Previous week](../week-11/index.qmd) · [Schedule](../../schedule.qmd) · [Next week](../week-13/index.qmd)
+Work on the term project.
+
+---
+
+[Previous week](../week-11/index.qmd) · [Course Schedule](../../schedule.qmd) · [Next week](../week-13/index.qmd)

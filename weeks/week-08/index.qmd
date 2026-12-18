@@ -1,26 +1,38 @@
 ---
-title: "Week 08 — Bankfull and effective discharge"
+title: "Week 8 — Rivers: Flow, Shear Stress and Resistance"
+subtitle: "Theme 2: River Science and Physical Processes"
+toc: false
 ---
-## Overview
 
-Flow frequency and sediment transport effectiveness.
+**Monday, March 1:** Rivers: Flow, Shear Stress and Resistance.  
+**Tuesday, March 2:** 7. Hydrology - shear stress and bedload.
+
+## Important dates
+
+**Exam 2 preparation assignment:** Due Friday, March 12, at 12 noon. Instructions will be posted when released.
 
 ## Lecture materials
 
-Materials will be posted here when released.
+Lecture slides will be posted here before lecture.
 
 ## Readings
 
-Public readings or links will be posted here.
+- Chartrand, S.M. (2026). *Fluid flow* course chapter.
+
+Weekly readings will be provided by the instructor, as described in the syllabus.
+
+[Fluid flow course notes (PDF)](../../notes/fluid-flow.pdf)
 
 ## Tutorial
 
-Flow frequency and sediment transport effectiveness. Instructions and data will be added when released.
+**7. Hydrology - shear stress and bedload**
 
-## Assignments
+Tutorial instructions and any public datasets will be posted here when released. Bring a laptop. Tutorial work is completed in class and submitted at the end of tutorial.
 
-Instructions will be posted here when released. Submit assessed work through Canvas.
+## Assignments and term project
 
-[Computational laboratory](../../lab.qmd)
+Exam 2 preparation assignment instructions will be posted when released.
 
-[Previous week](../week-07/index.qmd) · [Schedule](../../schedule.qmd) · [Next week](../week-09/index.qmd)
+---
+
+[Previous week](../week-07/index.qmd) · [Course Schedule](../../schedule.qmd) · [Next week](../week-09/index.qmd)

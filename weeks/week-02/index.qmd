@@ -1,28 +1,34 @@
 ---
-title: "Week 02 — The Western scientific framework and what is science?"
+title: "Week 2 — The Western scientific framework and what is science?"
+subtitle: "Theme 1: Science and River Restoration"
+toc: false
 ---
-## Overview
 
-Lecture: The Western scientific framework and what is science?.
-
-Tutorial: Hydrologic regimes, streamflow variability and watershed context; Stoltz Bluff.
+**Monday, January 18:** The Western scientific framework and what is science?.  
+**Tuesday, January 19:** 2. Stoltz Bluff watershed context.
 
 ## Lecture materials
 
-Materials will be posted here when released.
+Lecture slides will be posted here before lecture.
 
 ## Readings
 
-Public readings or links will be posted here.
+- Sneider and Larner (2009). *What is Science?* The Art of Being a Scientist: A Guide for Graduate Students and their Mentors. Cambridge University Press.
+
+Weekly readings will be provided by the instructor, as described in the syllabus.
 
 ## Tutorial
 
-Hydrologic regimes, streamflow variability and watershed context; Stoltz Bluff. Instructions and data will be added when released.
+**2. Stoltz Bluff watershed context**
 
-## Assignments
-
-Instructions will be posted here when released. Submit assessed work through Canvas.
+Tutorial instructions and any public datasets will be posted here when released. Bring a laptop. Tutorial work is completed in class and submitted at the end of tutorial.
 
 [Stoltz Bluff case study](../../cases.qmd)
 
-[Previous week](../week-01/index.qmd) · [Schedule](../../schedule.qmd) · [Next week](../week-03/index.qmd)
+## Assignments and term project
+
+Public assignment or project resources will be added here as appropriate.
+
+---
+
+[Previous week](../week-01/index.qmd) · [Course Schedule](../../schedule.qmd) · [Next week](../week-03/index.qmd)

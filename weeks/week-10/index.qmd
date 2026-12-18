@@ -1,26 +1,38 @@
 ---
-title: "Week 10 — Morphodynamics II and process-based restoration"
+title: "Week 10 — Restoration plans and management"
+subtitle: "Theme 3: River Restoration Planning and Practice"
+toc: false
 ---
-## Overview
 
-Numerical experiments and restoration alternatives.
+**Monday, March 15:** Restoration plans and management.  
+**Tuesday, March 16:** 9. Morphodynamic modeling: Case I.
+
+## Important dates
+
+**Mini-exam 2:** Monday, March 15, at 14:30 (start of lecture).
 
 ## Lecture materials
 
-Materials will be posted here when released.
+Lecture slides will be posted here before lecture.
 
 ## Readings
 
-Public readings or links will be posted here.
+- Papengelakis et al. (2023). *Measuring geomorphology in river assessment procedures 1.* JAWRA.
+
+Weekly readings will be provided by the instructor, as described in the syllabus.
 
 ## Tutorial
 
-Numerical experiments and restoration alternatives. Instructions and data will be added when released.
+**9. Morphodynamic modeling: Case I**
 
-## Assignments
+Tutorial instructions and any public datasets will be posted here when released. Bring a laptop. Tutorial work is completed in class and submitted at the end of tutorial.
 
-Instructions will be posted here when released. Submit assessed work through Canvas.
+[Open the computational laboratory](../../lab.qmd)
 
-[Computational laboratory](../../lab.qmd)
+## Assignments and term project
 
-[Previous week](../week-09/index.qmd) · [Schedule](../../schedule.qmd) · [Next week](../week-11/index.qmd)
+Public assignment or project resources will be added here as appropriate.
+
+---
+
+[Previous week](../week-09/index.qmd) · [Course Schedule](../../schedule.qmd) · [Next week](../week-11/index.qmd)

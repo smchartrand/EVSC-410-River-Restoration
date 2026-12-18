@@ -1,28 +1,34 @@
 ---
-title: "Week 03 — Developing research questions: the what and why"
+title: "Week 3 — Developing research questions: the what and why"
+subtitle: "Theme 1: Science and River Restoration"
+toc: false
 ---
-## Overview
 
-Lecture: Developing research questions: the what and why.
-
-Tutorial: Annual peak flows, flood-frequency analysis and case evidence.
+**Monday, January 25:** Developing research questions: the what and why.  
+**Tuesday, January 26:** 3. Stoltz Bluff case evidence.
 
 ## Lecture materials
 
-Materials will be posted here when released.
+Lecture slides will be posted here before lecture.
 
 ## Readings
 
-Public readings or links will be posted here.
+- Sneider and Larner (2009). *Questions Drive Research.* The Art of Being a Scientist: A Guide for Graduate Students and their Mentors. Cambridge University Press.
+
+Weekly readings will be provided by the instructor, as described in the syllabus.
 
 ## Tutorial
 
-Annual peak flows, flood-frequency analysis and case evidence. Instructions and data will be added when released.
+**3. Stoltz Bluff case evidence**
 
-## Assignments
-
-Instructions will be posted here when released. Submit assessed work through Canvas.
+Tutorial instructions and any public datasets will be posted here when released. Bring a laptop. Tutorial work is completed in class and submitted at the end of tutorial.
 
 [Stoltz Bluff case study](../../cases.qmd)
 
-[Previous week](../week-02/index.qmd) · [Schedule](../../schedule.qmd) · [Next week](../week-04/index.qmd)
+## Assignments and term project
+
+Public assignment or project resources will be added here as appropriate.
+
+---
+
+[Previous week](../week-02/index.qmd) · [Course Schedule](../../schedule.qmd) · [Next week](../week-04/index.qmd)

@@ -1,28 +1,16 @@
 ---
-title: "Week 06 — River hydraulics II and bedload"
+title: "Week 6 — Winter break"
+subtitle: "Theme 2: River Science and Physical Processes"
+toc: false
 ---
-## Overview
 
-Flow resistance, shear stress and sediment mobility.
-
-## Lecture materials
-
-Materials will be posted here when released.
+**Monday, February 15:** Winter break — no classes.  
+**Tuesday, February 16:** No tutorial.
 
 ## Readings
 
-Public readings or links will be posted here.
+No readings.
 
-## Tutorial
+---
 
-Flow resistance, shear stress and sediment mobility. Instructions and data will be added when released.
-
-## Assignments
-
-Instructions will be posted here when released. Submit assessed work through Canvas.
-
-[Fluid flow lecture notes](../../notes/fluid-flow.pdf)
-
-[Computational laboratory](../../lab.qmd)
-
-[Previous week](../week-05/index.qmd) · [Schedule](../../schedule.qmd) · [Next week](../week-07/index.qmd)
+[Previous week](../week-05/index.qmd) · [Course Schedule](../../schedule.qmd) · [Next week](../week-07/index.qmd)

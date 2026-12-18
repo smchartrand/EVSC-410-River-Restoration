@@ -1,26 +1,37 @@
 ---
-title: "Week 09 — Morphodynamics I"
+title: "Week 9 — Process Based River Restoration"
+subtitle: "Theme 2: River Science and Physical Processes"
+toc: false
 ---
-## Overview
 
-Bed evolution, sediment continuity and numerical stability.
+**Monday, March 8:** Process Based River Restoration.  
+**Tuesday, March 9:** 8. Hydrology - bankfull, effective & dominant flow.
+
+## Important dates
+
+**Reminder:** Exam 2 preparation assignment due Friday, March 12, at 12 noon.
 
 ## Lecture materials
 
-Materials will be posted here when released.
+Lecture slides will be posted here before lecture.
 
 ## Readings
 
-Public readings or links will be posted here.
+- Wohl et al. (2024). *Geomorphic context in process-based river restoration.* River Research and Applications.
+- Cluer and Thorne (2013). *A stream evolution model integrating habitat and ecosystem benefits.* River Research and Applications.
+
+Weekly readings will be provided by the instructor, as described in the syllabus.
 
 ## Tutorial
 
-Bed evolution, sediment continuity and numerical stability. Instructions and data will be added when released.
+**8. Hydrology - bankfull, effective & dominant flow**
 
-## Assignments
+Tutorial instructions and any public datasets will be posted here when released. Bring a laptop. Tutorial work is completed in class and submitted at the end of tutorial.
 
-Instructions will be posted here when released. Submit assessed work through Canvas.
+## Assignments and term project
 
-[Computational laboratory](../../lab.qmd)
+Public assignment or project resources will be added here as appropriate.
 
-[Previous week](../week-08/index.qmd) · [Schedule](../../schedule.qmd) · [Next week](../week-10/index.qmd)
+---
+
+[Previous week](../week-08/index.qmd) · [Course Schedule](../../schedule.qmd) · [Next week](../week-10/index.qmd)

@@ -1,26 +1,32 @@
 ---
-title: "Week 07 — Hydraulic geometry"
+title: "Week 7 — Rivers: Mountain and Lowland"
+subtitle: "Theme 2: River Science and Physical Processes"
+toc: false
 ---
-## Overview
 
-Width, depth and velocity relationships.
+**Monday, February 22:** Rivers: Mountain and Lowland.  
+**Tuesday, February 23:** 6. Hydrology - peak flows and exceedance.
 
 ## Lecture materials
 
-Materials will be posted here when released.
+Lecture slides will be posted here before lecture.
 
 ## Readings
 
-Public readings or links will be posted here.
+- Chartrand, S.M. (2026). *Channel morphology* course chapter.
+
+Weekly readings will be provided by the instructor, as described in the syllabus.
 
 ## Tutorial
 
-Width, depth and velocity relationships. Instructions and data will be added when released.
+**6. Hydrology - peak flows and exceedance**
 
-## Assignments
+Tutorial instructions and any public datasets will be posted here when released. Bring a laptop. Tutorial work is completed in class and submitted at the end of tutorial.
 
-Instructions will be posted here when released. Submit assessed work through Canvas.
+## Assignments and term project
 
-[Computational laboratory](../../lab.qmd)
+Public assignment or project resources will be added here as appropriate.
 
-[Previous week](../week-06/index.qmd) · [Schedule](../../schedule.qmd) · [Next week](../week-08/index.qmd)
+---
+
+[Previous week](../week-06/index.qmd) · [Course Schedule](../../schedule.qmd) · [Next week](../week-08/index.qmd)
