@@ -1,7 +1,0 @@
-# Lecture notes
-
-## Physical principles
-
-[Introduction to Fluid Flow (PDF)](notes/fluid-flow.pdf) — descriptions of motion, continuity, resistance and the Chézy equation.
-
-Additional chapters will be added as developed.
