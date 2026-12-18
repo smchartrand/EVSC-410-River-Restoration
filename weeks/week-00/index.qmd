@@ -1,0 +1,17 @@
+---
+title: "Week 0 — What does it mean to restore a river?"
+---
+
+**Monday, January 4:** No lecture — Imagine Day.
+
+**Tuesday, January 5:** Tutorial 0 — What does it mean to restore a river?
+
+## Reading
+
+Chartrand, S.M. (2026). *What is restoration* course chapter.
+
+## Tutorial materials
+
+Materials will be provided by the instructor.
+
+[Return to the Course Schedule](../../schedule.qmd)
