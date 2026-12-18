@@ -1,19 +1,73 @@
-# Course schedule
+---
+title: "Course Schedule"
+subtitle: "EVSC 410 River Restoration | Spring 2027"
+toc: false
+---
 
-Draft instructional sequence; calendar dates and reading break to be confirmed.
+**Lectures:** Mondays, 14:30–16:20 hrs (WMC3510)  
+**Tutorials:** Tuesdays, 12:30–14:20 hrs (WMC2503)
 
-| Week | Lecture | Tutorial / case work |
-|---|---|---|
-| [1](weeks/week-01/index.qmd) | Course introduction and example river restoration project: Stoltz Bluff | Climate and daily streamflow; Stoltz Bluff initial observations |
-| [2](weeks/week-02/index.qmd) | The Western scientific framework and what is science? | Hydrologic regimes, streamflow variability and watershed context; Stoltz Bluff |
-| [3](weeks/week-03/index.qmd) | Developing research questions: the what and why | Annual peak flows, flood-frequency analysis and case evidence |
-| [4](weeks/week-04/index.qmd) | Traditional knowledge and science | Exceedance probabilities, return periods and Stoltz Bluff evidence synthesis |
-| [5](weeks/week-05/index.qmd) | River hydraulics I | Continuity, flow classification and normal depth |
-| [6](weeks/week-06/index.qmd) | River hydraulics II and bedload | Flow resistance, shear stress and sediment mobility |
-| [7](weeks/week-07/index.qmd) | Hydraulic geometry | Width, depth and velocity relationships |
-| [8](weeks/week-08/index.qmd) | Bankfull and effective discharge | Flow frequency and sediment transport effectiveness |
-| [9](weeks/week-09/index.qmd) | Morphodynamics I | Bed evolution, sediment continuity and numerical stability |
-| [10](weeks/week-10/index.qmd) | Morphodynamics II and process-based restoration | Numerical experiments and restoration alternatives |
-| [11](weeks/week-11/index.qmd) | Restoration plans and management | Design rationale and project work |
-| [12](weeks/week-12/index.qmd) | Post-project monitoring and adaptation | Monitoring indicators and project work |
-| [13](weeks/week-13/index.qmd) | River restoration and climate change | Climate sensitivity and project synthesis |
+Weekly readings will be handed out in class the week prior to when the reading is due, except for the first week. Pre-class prep instructions including tutorial information will be uploaded to the course website by the Sunday evening prior to each week's class, except the first week. Lecture slides will be available before lectures on the course website.
+
+Click on a linked week number to access weekly course materials. Refer to the [Course Syllabus](syllabus.qmd) for assessment details and course policies.
+
+```{=html}
+<style>
+.evsc-schedule { width: 100%; border-collapse: collapse; margin-bottom: 1.5rem; font-size: 0.94rem; }
+.evsc-schedule th, .evsc-schedule td { border: 1px solid var(--bs-border-color, #ccc); padding: 0.55rem; vertical-align: top; }
+.evsc-schedule thead th { background: var(--bs-tertiary-bg, #eee); }
+.evsc-schedule .theme th { background: #ead3d7; color: #40232a; text-align: left; }
+.evsc-schedule .reading td { background: var(--bs-tertiary-bg, #f5f5f5); font-size: 0.9em; }
+.evsc-schedule .important { color: #b32636; font-weight: 700; }
+.evsc-schedule .week-date { white-space: nowrap; font-size: 0.88em; }
+.evsc-schedule .tutorial { color: inherit; }
+</style>
+<div class="table-responsive">
+<table class="evsc-schedule">
+<colgroup><col style="width:17%"><col style="width:42%"><col style="width:41%"></colgroup>
+<thead><tr><th scope="col">Week / Date</th><th scope="col">Lecture Topic (Mon.)</th><th scope="col">Tutorial Topic (Tues.)</th></tr></thead>
+
+<tbody>
+<tr class="theme"><th colspan="3" scope="rowgroup">Theme 1: Science and River Restoration</th></tr>
+<tr><th scope="row"><a href="weeks/week-00/index.html">Week 0</a><br><span class="week-date">Jan. 4–5</span></th><td><span class="important">NO LECTURE — IMAGINE DAY</span></td><td>0. What does it mean to restore a river?</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> Chartrand, S.M. (2026). <em>What is restoration</em> course chapter.</td></tr>
+<tr><th scope="row"><a href="weeks/week-01/index.html">Week 1</a><br><span class="week-date">Jan. 11–12</span></th><td><strong>Course introduction and river restoration example</strong></td><td>1. Stoltz Bluff initial observations</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> Wohl et al. (2015). <em>The science and practice of river restoration.</em> Water Resources Research.</td></tr>
+<tr><th scope="row"><a href="weeks/week-02/index.html">Week 2</a><br><span class="week-date">Jan. 18–19</span></th><td><strong>The Western scientific framework and what is science?</strong></td><td>2. Stoltz Bluff watershed context</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> Sneider and Larner (2009). <em>What is Science?</em> The Art of Being a Scientist: A Guide for Graduate Students and their Mentors. Cambridge University Press.</td></tr>
+<tr><th scope="row"><a href="weeks/week-03/index.html">Week 3</a><br><span class="week-date">Jan. 25–26</span></th><td><strong>Developing research questions: the what and why</strong></td><td>3. Stoltz Bluff case evidence</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> Sneider and Larner (2009). <em>Questions Drive Research.</em> The Art of Being a Scientist: A Guide for Graduate Students and their Mentors. Cambridge University Press.</td></tr>
+<tr><th scope="row"><a href="weeks/week-04/index.html">Week 4</a><br><span class="week-date">Feb. 1–2</span></th><td><strong>Traditional knowledge and science</strong></td><td>4. Stoltz Bluff evidence synthesis</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> Bradford et al. (2025). <em>Indigenous stream caretaking for Pacific salmon.</em> FACETS.</td></tr>
+</tbody>
+<tbody>
+<tr class="theme"><th colspan="3" scope="rowgroup">Theme 2: River Science and Physical Processes</th></tr>
+<tr><th scope="row"><a href="weeks/week-05/index.html">Week 5</a><br><span class="week-date">Feb. 8–9</span></th><td><strong>Watersheds and Landscape Processes</strong><br><span class="important">IN-CLASS MINI-EXAM 1 — Feb. 8, 14:30</span></td><td>5. Hydrology - streamflow</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> Winkler et al. (2010). <em>Hydrologic Processes and Watershed Response.</em> Compendium of Forest Hydrology and Geomorphology in British Columbia.</td></tr>
+<tr><th scope="row">Week 6<br><span class="week-date">Feb. 15–16</span></th><td><span class="important">WINTER BREAK — NO CLASSES</span></td><td>No tutorial</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> No readings or tutorial.</td></tr>
+<tr><th scope="row"><a href="weeks/week-07/index.html">Week 7</a><br><span class="week-date">Feb. 22–23</span></th><td><strong>Rivers: Mountain and Lowland</strong></td><td>6. Hydrology - peak flows and exceedance</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> Chartrand, S.M. (2026). <em>Channel morphology</em> course chapter.</td></tr>
+<tr><th scope="row"><a href="weeks/week-08/index.html">Week 8</a><br><span class="week-date">Mar. 1–2</span></th><td><strong>Rivers: Flow, Shear Stress and Resistance</strong><br><span class="important">EXAM 2 PREP ASSIGNMENT — Due Mar. 12, 12 noon</span></td><td>7. Hydrology - shear stress and bedload</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> Chartrand, S.M. (2026). <em>Fluid flow</em> course chapter.</td></tr>
+<tr><th scope="row"><a href="weeks/week-09/index.html">Week 9</a><br><span class="week-date">Mar. 8–9</span></th><td><strong>Process Based River Restoration</strong></td><td>8. Hydrology - bankfull, effective &amp; dominant flow</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> Wohl et al. (2024). <em>Geomorphic context in process-based river restoration.</em> River Research and Applications.<br><strong>Reading:</strong> Cluer and Thorne (2013). <em>A stream evolution model integrating habitat and ecosystem benefits.</em> River Research and Applications.</td></tr>
+</tbody>
+<tbody>
+<tr class="theme"><th colspan="3" scope="rowgroup">Theme 3: River Restoration Planning and Practice</th></tr>
+<tr><th scope="row"><a href="weeks/week-10/index.html">Week 10</a><br><span class="week-date">Mar. 15–16</span></th><td><strong>Restoration plans and management</strong><br><span class="important">IN-CLASS MINI-EXAM 2 — Mar. 15, 14:30</span></td><td>9. Morphodynamic modeling: Case I</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> Papengelakis et al. (2023). <em>Measuring geomorphology in river assessment procedures 1.</em> JAWRA.</td></tr>
+<tr><th scope="row"><a href="weeks/week-11/index.html">Week 11</a><br><span class="week-date">Mar. 22–23</span></th><td><strong>Post-project monitoring and adaptation</strong></td><td>10. Morphodynamic modeling: Case II</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> Papengelakis et al. (2023). <em>Measuring geomorphology in river assessment procedures 2.</em> JAWRA.</td></tr>
+<tr><th scope="row"><a href="weeks/week-12/index.html">Week 12</a><br><span class="week-date">Mar. 29–30</span></th><td><span class="important">NO CLASS MONDAY — UNIVERSITY CLOSED</span></td><td>11. Morphodynamic modeling: Case III</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> No readings. Work on term project.</td></tr>
+<tr><th scope="row"><a href="weeks/week-13/index.html">Week 13</a><br><span class="week-date">Apr. 5–6</span></th><td><strong>Tentative: Restoration and Climate Change</strong></td><td><span class="important">MINI-EXAM 3 — Apr. 6, 12:30 (start of tutorial)</span></td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> No readings. Work on term project.</td></tr>
+<tr><th scope="row">Week 13<br><span class="week-date">Apr. 12</span></th><td><strong>No regular lecture</strong><br><span class="important">TERM PROJECT PRESENTATIONS</span></td><td>No tutorial</td></tr>
+<tr class="reading"><td colspan="3"><strong>Reading:</strong> No reading this week.</td></tr>
+</tbody>
+</table>
+</div>
+```
+
+The final class project is due on the last day of the last week of regularly scheduled classes by 11:59 pm. Late submissions will not be accepted.
