@@ -5,6 +5,7 @@ project:
     - "images/**"
     - "notes/*.pdf"
     - "weeks/**/materials/**"
+    - "syllabus**"
 website:
   title: "EVSC 410 | River Restoration"
   navbar:
